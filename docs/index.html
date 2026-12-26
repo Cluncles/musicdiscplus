@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Music Disc Plus - Wiki</title>
-  <meta name="description" content="Wiki for Music Disc Plus, a Minecraft Bedrock add-on that adds 18 classical music discs.">
+  <meta name="description" content="Wiki for Music Disc Plus, a Minecraft Bedrock add-on that adds 10 classical music discs.">
   <style>
     :root {
       color-scheme: light;
@@ -125,9 +125,11 @@
       background: var(--code-bg);
       padding-inline: 4px;
       border-radius: 3px;
+      overflow-wrap: break-word;
     }
     .table-wrap {
       overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
       border: 1px solid var(--line);
       border-radius: var(--radius);
       background: var(--surface);
@@ -159,9 +161,20 @@
       color: var(--muted);
       font-size: 0.92rem;
     }
+    @media (max-width: 700px) {
+      .wrap { padding-inline: 16px; padding-block: 24px 40px; }
+      main { gap: 32px; }
+      .header-row { flex-direction: column; align-items: flex-start; }
+      .theme-toggle { width: 100%; max-width: 220px; }
+    }
     @media (max-width: 560px) {
-      .wrap { padding-inline: 16px; padding-block-start: 24px; }
+      body { font-size: 15px; }
       h1 { font-size: 1.7rem; }
+      h2 { font-size: 1.15rem; }
+      nav { gap: 10px 14px; }
+      nav a { padding-block: 4px; }
+      th, td { padding: 8px 10px; }
+      table { font-size: 0.9rem; min-width: 480px; }
     }
   </style>
 </head>
@@ -175,7 +188,7 @@
         </div>
         <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme">Dark mode</button>
       </div>
-      <p class="lead">A small add-on that adds 18 classical music discs to Minecraft Bedrock. The discs work in jukeboxes and can be found in survival loot.</p>
+      <p class="lead">A small add-on that adds 10 classical music discs to Minecraft Bedrock. The discs work in jukeboxes and can be found in survival loot.</p>
       <nav aria-label="Page sections">
         <a href="#install">Install</a>
         <a href="#use">How to use</a>
@@ -203,7 +216,7 @@
           <li>Use a disc on a jukebox to play it. Ejecting the disc stops the music.</li>
           <li>Discs also work with hoppers feeding jukeboxes.</li>
           <li>For a playlist, place a single chest directly above a jukebox and fill it with discs (Bedrock 26.70+).</li>
-          <li>Example command: <code>/give @s music_disc_plus:beethoven_fur_elise</code></li>
+          <li>Example command: <code>/give @s music_disc_plus:bach_suite_no_3</code></li>
         </ul>
         <p class="note" style="margin-block-start: 16px;">Vanilla music discs and vanilla jukebox music are not changed by this add-on.</p>
       </section>
@@ -220,15 +233,15 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>Simple dungeon</td><td>Fur Elise; Bach Orchestral Suite No. 3</td></tr>
-              <tr><td>Abandoned mineshaft</td><td>Symphony No. 5; Moonlight Sonata</td></tr>
-              <tr><td>Shipwreck supply</td><td>Handel Xerxes; Marriage of Figaro Overture</td></tr>
-              <tr><td>Desert pyramid</td><td>Alla Turca; Piano Concerto No. 21 (Andante)</td></tr>
-              <tr><td>Jungle temple</td><td>Mozart Sonata K.333 I (Allegro); K.333 II (Andante)</td></tr>
-              <tr><td>Buried treasure</td><td>Ode to Joy; Emperor Concerto</td></tr>
-              <tr><td>Stronghold library</td><td>Pathetique (Adagio); Symphony No. 7</td></tr>
-              <tr><td>End city treasure</td><td>Egmont Overture; Symphony No. 40 I</td></tr>
-              <tr><td>Trial chambers (reward)</td><td>Bach Badinerie; Mozart Sonata K.333 III (Allegretto)</td></tr>
+              <tr><td>Simple dungeon</td><td>§7J.S. Bach — Orchestral Suite No. 3 in D Major, BWV 1068</td></tr>
+              <tr><td>Abandoned mineshaft</td><td>§7Mozart — Symphony No. 40 in G Minor, K.550: I. Molto allegro</td></tr>
+              <tr><td>Shipwreck supply</td><td>§7Handel — Xerxes, HWV 40; §7Mozart — Overture to The Marriage of Figaro, K.492</td></tr>
+              <tr><td>Desert pyramid</td><td>§7Mozart — Alla Turca (Rondo alla turca, K.331)</td></tr>
+              <tr><td>Jungle temple</td><td>§7Mozart — Sonata No. 13 in B-flat Major, K.333: I. Allegro</td></tr>
+              <tr><td>Buried treasure</td><td>§7Mozart — Piano Concerto No. 21 in C Major, K.467: II. Andante</td></tr>
+              <tr><td>Stronghold library</td><td>§7Mozart — Sonata No. 13 in B-flat Major, K.333: III. Allegretto grazioso</td></tr>
+              <tr><td>End city treasure</td><td>§7J.S. Bach — Orchestral Suite No. 2 in B Minor, BWV 1067: VII. Badinerie</td></tr>
+              <tr><td>Trial chambers (reward)</td><td>§7Mozart — Sonata No. 13 in B-flat Major, K.333: II. Andante cantabile</td></tr>
             </tbody>
           </table>
         </div>
@@ -247,24 +260,16 @@
               </tr>
             </thead>
             <tbody>
-              <tr><td>J.S. Bach - Orchestral Suite No. 3 in D Major, BWV 1068</td><td><code>music_disc_plus:bach_suite_no_3</code></td><td class="num">3:03</td><td class="num">1</td></tr>
-              <tr><td>Beethoven - Symphony No. 9 "Choral", Op. 125: IV. Ode to Joy</td><td><code>music_disc_plus:beethoven_ode_to_joy</code></td><td class="num">13:52</td><td class="num">1</td></tr>
-              <tr><td>Beethoven - Piano Sonata No. 8 "Pathetique", Op. 13: II. Adagio cantabile</td><td><code>music_disc_plus:beethoven_pathetique</code></td><td class="num">4:44</td><td class="num">2</td></tr>
-              <tr><td>Mozart - Sonata No. 13 in B-flat Major, K.333: II. Andante cantabile</td><td><code>music_disc_plus:mozart_k333_ii_andante</code></td><td class="num">6:16</td><td class="num">2</td></tr>
-              <tr><td>Beethoven - Symphony No. 7 in A Major, Op. 92: II. Allegretto</td><td><code>music_disc_plus:beethoven_symphony_7</code></td><td class="num">8:11</td><td class="num">3</td></tr>
-              <tr><td>Mozart - Piano Concerto No. 21 in C Major, K.467: II. Andante</td><td><code>music_disc_plus:mozart_k467_ii_andante</code></td><td class="num">4:21</td><td class="num">3</td></tr>
-              <tr><td>Beethoven - Egmont Overture, Op. 84</td><td><code>music_disc_plus:beethoven_egmont</code></td><td class="num">8:25</td><td class="num">4</td></tr>
-              <tr><td>Mozart - Sonata No. 13 in B-flat Major, K.333: I. Allegro</td><td><code>music_disc_plus:mozart_k333_i_allegro</code></td><td class="num">5:33</td><td class="num">4</td></tr>
-              <tr><td>Beethoven - Piano Concerto No. 5 "Emperor", Op. 73: III. Rondo</td><td><code>music_disc_plus:beethoven_emperor</code></td><td class="num">10:02</td><td class="num">5</td></tr>
-              <tr><td>Mozart - Sonata No. 13 in B-flat Major, K.333: III. Allegretto grazioso</td><td><code>music_disc_plus:mozart_k333_iii_allegretto</code></td><td class="num">6:38</td><td class="num">5</td></tr>
-              <tr><td>Mozart - Alla Turca (Rondo alla turca, K.331)</td><td><code>music_disc_plus:mozart_alla_turca</code></td><td class="num">3:35</td><td class="num">6</td></tr>
-              <tr><td>Handel - Xerxes, HWV 40</td><td><code>music_disc_plus:handel_xerxes</code></td><td class="num">5:36</td><td class="num">7</td></tr>
-              <tr><td>Mozart - Overture to The Marriage of Figaro, K.492</td><td><code>music_disc_plus:mozart_figaro_overture</code></td><td class="num">4:01</td><td class="num">8</td></tr>
-              <tr><td>Mozart - Symphony No. 40 in G Minor, K.550: I. Molto allegro</td><td><code>music_disc_plus:mozart_symphony_40_i</code></td><td class="num">5:59</td><td class="num">9</td></tr>
-              <tr><td>J.S. Bach - Orchestral Suite No. 2 in B Minor, BWV 1067: VII. Badinerie</td><td><code>music_disc_plus:bach_badinerie</code></td><td class="num">1:23</td><td class="num">10</td></tr>
-              <tr><td>Beethoven - Fur Elise, WoO 59</td><td><code>music_disc_plus:beethoven_fur_elise</code></td><td class="num">3:07</td><td class="num">11</td></tr>
-              <tr><td>Beethoven - Symphony No. 5 in C Minor, Op. 67: I. Allegro con brio</td><td><code>music_disc_plus:beethoven_symphony_5</code></td><td class="num">5:35</td><td class="num">12</td></tr>
-              <tr><td>Beethoven - Piano Sonata No. 14 "Moonlight", Op. 27 No. 2: I. Adagio sostenuto</td><td><code>music_disc_plus:beethoven_moonlight</code></td><td class="num">5:18</td><td class="num">13</td></tr>
+              <tr><td>§7J.S. Bach — Orchestral Suite No. 3 in D Major, BWV 1068</td><td><code>music_disc_plus:bach_suite_no_3</code></td><td class="num">3:03</td><td class="num">1</td></tr>
+              <tr><td>§7Mozart — Sonata No. 13 in B-flat Major, K.333: II. Andante cantabile</td><td><code>music_disc_plus:mozart_k333_ii_andante</code></td><td class="num">6:16</td><td class="num">2</td></tr>
+              <tr><td>§7Mozart — Piano Concerto No. 21 in C Major, K.467: II. Andante</td><td><code>music_disc_plus:mozart_k467_ii_andante</code></td><td class="num">4:21</td><td class="num">3</td></tr>
+              <tr><td>§7Mozart — Sonata No. 13 in B-flat Major, K.333: I. Allegro</td><td><code>music_disc_plus:mozart_k333_i_allegro</code></td><td class="num">5:33</td><td class="num">4</td></tr>
+              <tr><td>§7Mozart — Sonata No. 13 in B-flat Major, K.333: III. Allegretto grazioso</td><td><code>music_disc_plus:mozart_k333_iii_allegretto</code></td><td class="num">6:38</td><td class="num">5</td></tr>
+              <tr><td>§7Mozart — Alla Turca (Rondo alla turca, K.331)</td><td><code>music_disc_plus:mozart_alla_turca</code></td><td class="num">3:35</td><td class="num">6</td></tr>
+              <tr><td>§7Handel — Xerxes, HWV 40</td><td><code>music_disc_plus:handel_xerxes</code></td><td class="num">5:36</td><td class="num">7</td></tr>
+              <tr><td>§7Mozart — Overture to The Marriage of Figaro, K.492</td><td><code>music_disc_plus:mozart_figaro_overture</code></td><td class="num">4:01</td><td class="num">8</td></tr>
+              <tr><td>§7Mozart — Symphony No. 40 in G Minor, K.550: I. Molto allegro</td><td><code>music_disc_plus:mozart_symphony_40_i</code></td><td class="num">5:59</td><td class="num">9</td></tr>
+              <tr><td>§7J.S. Bach — Orchestral Suite No. 2 in B Minor, BWV 1067: VII. Badinerie</td><td><code>music_disc_plus:bach_badinerie</code></td><td class="num">1:23</td><td class="num">10</td></tr>
             </tbody>
           </table>
         </div>
@@ -274,15 +279,15 @@
         <h2 id="notes-title">Notes</h2>
         <ul>
           <li>More tracks can be added on request, as long as the music is free to use (public domain or a compatible license).</li>
-          <li>This add-on is a fan-made project and is not affiliated with Mojang or Naxos.</li>
+          <li>This add-on is a fan-made project and is not affiliated with Mojang.</li>
         </ul>
       </section>
 
       <section id="credits" aria-labelledby="credits-title">
         <h2 id="credits-title">Credits &amp; license</h2>
         <ul>
-          <li>Compositions by Ludwig van Beethoven, J.S. Bach, and W.A. Mozart are public domain.</li>
-          <li>Beethoven recordings converted from <em>The Very Best of Beethoven</em> (Naxos 8.552105-06, 2005); Bach/Mozart recordings via chosic.com.</li>
+          <li>Compositions by J.S. Bach, G.F. Handel, and W.A. Mozart are public domain.</li>
+          <li>Recordings sourced from chosic.com (free-to-use classical recordings, per their terms).</li>
           <li>Disc icons are recolors of the vanilla Minecraft <code>music_disc_bounce</code> texture (? Mojang AB).</li>
           <li>Addon code/data is licensed under the MIT License (see <code>LICENSE.md</code> in the pack).</li>
         </ul>
@@ -290,7 +295,7 @@
     </main>
 
     <footer>
-      <p>Music Disc Plus v1.1.1 ? wiki page for the project.</p>
+      <p>Music Disc Plus v1.2.0 - wiki page for the project.</p>
     </footer>
   </div>
   <script>
