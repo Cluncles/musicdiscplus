@@ -18,12 +18,6 @@ This add-on is also meant to be a starting point: you can replace or add your ow
    - Resource Pack: **Music Disc Plus (RP)**
 3. No experiments required. (The chest-playlist feature itself needs game version 26.70+.)
 
-## How to use
-
-- Get a disc in Creative (Items -> Records group, search "Music Disc"), or with commands, e.g. `/give @s music_disc_plus:bach_suite_no_3`
-- Right-click a jukebox with the disc to play it
-- Or place a **single chest** directly above a jukebox, fill it with discs, and let the playlist loop
-
 ## Make your own
 
 1. Add your `.ogg` file to `MusicDiscPlus_RP/sounds/music_disc_plus/`.
