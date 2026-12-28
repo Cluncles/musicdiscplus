@@ -6,7 +6,7 @@
 
 Music Disc Plus adds 14 custom music discs that work in jukeboxes. Each disc has its own recolored icon, comparator signal, and full-length track.Vanilla music discs are completely unaffected.
 
-This add-on is also meant to be a starting point: you can replace or add your own `.ogg` tracks and register them as new discs.
+You can replace or add your own `.ogg` tracks and register them as new discs.
 
 ## Installation
 
