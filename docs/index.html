@@ -398,12 +398,18 @@
         <div class="note">
           <p>This add-on can be used as a sample/template. The included tracks are examples.</p>
           <ol style="margin-block-start: 12px;">
-            <li>Add your <span class="inline-code"><code>.ogg</code></span> file to <span class="inline-code"><code>MusicDiscPlus_RP/sounds/music_disc_plus/</code></span>.</li>
-            <li>Create a disc item JSON in <span class="inline-code"><code>MusicDiscPlus_BP/items/</code></span> (copy an existing one and change the ID, duration, and comparator).</li>
-            <li>Register the sound in <span class="inline-code"><code>MusicDiscPlus_RP/sounds/sound_definitions.json</code></span> and the texture in <span class="inline-code"><code>MusicDiscPlus_RP/textures/item_texture.json</code></span>.</li>
-            <li>Add the name in <span class="inline-code"><code>MusicDiscPlus_RP/texts/en_US.lang</code></span> and the disc entry in <span class="inline-code"><code>MusicDiscPlus_BP/scripts/main.js</code></span>.</li>
+            <li><strong>Audio:</strong> export your track as <span class="inline-code"><code>.ogg</code></span> (mono recommended) and place it at <span class="inline-code"><code>MusicDiscPlus_RP/sounds/music_disc_plus/my_song.ogg</code></span>.</li>
+            <li><strong>Item:</strong> copy an existing JSON in <span class="inline-code"><code>MusicDiscPlus_BP/items/</code></span>. Set a unique <span class="inline-code"><code>identifier</code></span>, <span class="inline-code"><code>minecraft:record.duration</code></span> (seconds), and <span class="inline-code"><code>comparator_signal</code></span>.</li>
+            <li><strong>Register:</strong> add the same ID to <span class="inline-code"><code>MusicDiscPlus_RP/sounds/sound_definitions.json</code></span>, <span class="inline-code"><code>MusicDiscPlus_RP/textures/item_texture.json</code></span>, and <span class="inline-code"><code>MusicDiscPlus_RP/texts/en_US.lang</code></span>.</li>
+            <li><strong>Script catalog:</strong> open <span class="inline-code"><code>MusicDiscPlus_BP/scripts/main.js</code></span> and add an entry to <span class="inline-code"><code>DISC_CATALOG</code></span> using the same ID:</li>
           </ol>
-          <p style="margin-block-start: 10px;">Use your own music or recordings you have permission to use.</p>
+          <pre style="margin-block-start: 12px;"><code>"music_disc_plus:my_song": {
+  "id": "music_disc_plus:my_song",
+  "sound": "music_disc_plus:my_song",
+  "title": "Artist - My Song",
+  "duration": 183.5
+}</code></pre>
+          <p style="margin-block-start: 12px;" class="small">The <span class="inline-code"><code>id</code></span>, sound key, and item identifier must match. <span class="inline-code"><code>duration</code></span> is in seconds. If you publish a fork, use your own namespace/UUIDs and only include music you have permission to redistribute.</p>
         </div>
       </section>
       <section id="support" aria-labelledby="support-title">
