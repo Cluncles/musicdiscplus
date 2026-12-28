@@ -46,10 +46,6 @@ Use your own music or recordings you have permission to use.
 | `music_disc_plus:bach_suite_no_2_menuett` | J.S. Bach - Orchestral Suite No. 2 in B Minor, BWV 1067: VI. Menuett | 1:36 | 13 |
 | `music_disc_plus:bach_toccata_fugue_d_minor` | J.S. Bach - Toccata and Fugue in D Minor, BWV 565 | 8:38 | 14 |
 
-## Requests
-
-- More tracks can be added on request, as long as the music is free to use (public domain or a compatible license).
-
 ## Credits
 
 - Compositions by J.S. Bach, G.F. Handel, W.A. Mozart, and Tomaso Albinoni (Adagio in G minor, commonly attributed) are public domain.
