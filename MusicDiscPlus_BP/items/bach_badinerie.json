@@ -4,7 +4,7 @@
     "description": {
       "identifier": "music_disc_plus:bach_badinerie",
       "menu_category": {
-        "category": "Items",
+        "category": "items",
         "group": "minecraft:itemGroup.name.record"
       }
     },

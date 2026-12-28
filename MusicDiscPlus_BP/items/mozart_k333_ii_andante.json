@@ -4,7 +4,7 @@
     "description": {
       "identifier": "music_disc_plus:mozart_k333_ii_andante",
       "menu_category": {
-        "category": "Items",
+        "category": "items",
         "group": "minecraft:itemGroup.name.record"
       }
     },

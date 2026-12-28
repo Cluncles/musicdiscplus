@@ -4,7 +4,7 @@
     "description": {
       "identifier": "music_disc_plus:mozart_symphony_40_i",
       "menu_category": {
-        "category": "Items",
+        "category": "items",
         "group": "minecraft:itemGroup.name.record"
       }
     },
