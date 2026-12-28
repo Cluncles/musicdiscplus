@@ -396,20 +396,23 @@
       <section id="custom" aria-labelledby="custom-title">
         <div class="section-head"><span class="section-no" aria-hidden="true">02</span><h2 id="custom-title">Make your own</h2></div>
         <div class="note">
-          <p>This add-on can be used as a sample/template. The included tracks are examples.</p>
+          <p>This add-on is a sample/template. Playback is handled by a script (not just the item record event), so each custom disc also needs a script catalog entry.</p>
           <ol style="margin-block-start: 12px;">
             <li><strong>Audio:</strong> export your track as <span class="inline-code"><code>.ogg</code></span> (mono recommended) and place it at <span class="inline-code"><code>MusicDiscPlus_RP/sounds/music_disc_plus/my_song.ogg</code></span>.</li>
             <li><strong>Item:</strong> copy an existing JSON in <span class="inline-code"><code>MusicDiscPlus_BP/items/</code></span>. Set a unique <span class="inline-code"><code>identifier</code></span>, <span class="inline-code"><code>minecraft:record.duration</code></span> (seconds), and <span class="inline-code"><code>comparator_signal</code></span>.</li>
             <li><strong>Register:</strong> add the same ID to <span class="inline-code"><code>MusicDiscPlus_RP/sounds/sound_definitions.json</code></span>, <span class="inline-code"><code>MusicDiscPlus_RP/textures/item_texture.json</code></span>, and <span class="inline-code"><code>MusicDiscPlus_RP/texts/en_US.lang</code></span>.</li>
-            <li><strong>Script catalog:</strong> open <span class="inline-code"><code>MusicDiscPlus_BP/scripts/main.js</code></span> and add an entry to <span class="inline-code"><code>DISC_CATALOG</code></span> using the same ID:</li>
+            <li><strong>Script catalog (required):</strong> open <span class="inline-code"><code>MusicDiscPlus_BP/scripts/main.js</code></span> and add your disc to <span class="inline-code"><code>DISC_CATALOG</code></span>. This is what the script uses to play/stop the sound.</li>
           </ol>
-          <pre style="margin-block-start: 12px;"><code>"music_disc_plus:my_song": {
-  "id": "music_disc_plus:my_song",
-  "sound": "music_disc_plus:my_song",
-  "title": "Artist - My Song",
-  "duration": 183.5
-}</code></pre>
-          <p style="margin-block-start: 12px;" class="small">The <span class="inline-code"><code>id</code></span>, sound key, and item identifier must match. <span class="inline-code"><code>duration</code></span> is in seconds.</p>
+          <pre style="margin-block-start: 12px;"><code>const DISC_CATALOG = {
+  "music_disc_plus:my_song": {
+    "id": "music_disc_plus:my_song",
+    "sound": "music_disc_plus:my_song",
+    "title": "Artist - My Song",
+    "duration": 183.5
+  },
+  // ...existing discs
+};</code></pre>
+          <p style="margin-block-start: 12px;" class="small">The <span class="inline-code"><code>id</code></span>, sound key, and item identifier must match. <span class="inline-code"><code>duration</code></span> is in seconds. Personal use only; do not redistribute this pack. Only use music you have permission to use.</p>
         </div>
       </section>
       <section id="support" aria-labelledby="support-title">
