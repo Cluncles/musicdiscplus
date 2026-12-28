@@ -10,7 +10,7 @@
 - Chest loot: 50% chance (location-specific bonus pool, 1 random disc from that structure) in newly generated dungeon, mineshaft, shipwreck supply, desert pyramid, jungle temple, buried treasure, stronghold library, end city treasure, and trial chambers reward chests.
 - Behavior/resource pack manifests, pack icons, LICENSE, and publish/wiki docs.
 
-### Music added
+### Music added Samples
 - J.S. Bach - Orchestral Suite No. 3 in D Major, BWV 1068 (`music_disc_plus:bach_suite_no_3`)
 - Mozart - Sonata No. 13 in B-flat Major, K.333: II. Andante cantabile (`music_disc_plus:mozart_k333_ii_andante`)
 - Mozart - Piano Concerto No. 21 in C Major, K.467: II. Andante (`music_disc_plus:mozart_k467_ii_andante`)
