@@ -1,0 +1,149 @@
+{
+  "format_version": "1.26.10",
+  "sound_definitions": {
+    "music_disc_plus:bach_suite_no_3": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/bach_suite_no_3",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_k333_ii_andante": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_k333_ii_andante",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_k467_ii_andante": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_k467_ii_andante",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_k333_i_allegro": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_k333_i_allegro",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_k333_iii_allegretto": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_k333_iii_allegretto",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_alla_turca": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_alla_turca",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:handel_xerxes": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/handel_xerxes",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_figaro_overture": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_figaro_overture",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_symphony_40_i": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_symphony_40_i",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:bach_badinerie": {
+      "category": "record",
+      "max_distance": 64,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/bach_badinerie",
+          "stream": true
+        }
+      ]
+    },
+    "music_disc_plus:albinoni_adagio_g_minor": {
+      "category": "record",
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/albinoni_adagio_g_minor",
+          "stream": true,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "music_disc_plus:mozart_eine_kleine_nachtmusik": {
+      "category": "record",
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/mozart_eine_kleine_nachtmusik",
+          "stream": true,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "music_disc_plus:bach_suite_no_2_menuett": {
+      "category": "record",
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/bach_suite_no_2_menuett",
+          "stream": true,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "music_disc_plus:bach_toccata_fugue_d_minor": {
+      "category": "record",
+      "max_distance": 64.0,
+      "sounds": [
+        {
+          "name": "sounds/music_disc_plus/bach_toccata_fugue_d_minor",
+          "stream": true,
+          "load_on_low_memory": true
+        }
+      ]
+    }
+  }
+}
