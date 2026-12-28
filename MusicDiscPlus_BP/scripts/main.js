@@ -18,18 +18,6 @@ import { BlockComponentTypes, BlockVolume, system, world } from "@minecraft/serv
 
 // Music Disc Plus - jukebox playback (original implementation).
 
-// Detects our discs inside jukeboxes in three ways:
-
-//   1. a player inserts a disc by hand,
-
-//   2. a disc is fed in by a hopper,
-
-//   3. a chest playlist above the jukebox swaps discs automatically.
-
-// Cases 2 and 3 fire no player event, so nearby jukeboxes are also
-
-// scanned periodically (see scanSurroundings below).
-
 
 
 const DISC_CATALOG = {
