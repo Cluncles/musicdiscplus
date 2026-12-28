@@ -4,7 +4,7 @@
     "description": {
       "identifier": "music_disc_plus:albinoni_adagio_g_minor",
       "menu_category": {
-        "category": "Items",
+        "category": "items",
         "group": "minecraft:itemGroup.name.record"
       }
     },
