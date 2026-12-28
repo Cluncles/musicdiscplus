@@ -354,7 +354,7 @@
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
       </div>
-      <p class="lead">14 classical discs for your jukebox. Vanilla music stays untouched.</p>
+      <p class="lead">14 classical discs for your jukebox, included as sample music. Use this pack as a template to add your own custom songs. Vanilla music stays untouched.</p>
       <dl class="facts" aria-label="Quick facts">
         <div><dt>Version</dt><dd>v1.3.0</dd></div>
         <div><dt>Discs</dt><dd>14 tracks</dd></div>
@@ -362,34 +362,14 @@
         <div><dt>Packs</dt><dd>BP + RP</dd></div>
       </dl>
       <nav aria-label="Page sections">
-        <a href="#loot">Loot</a>
         <a href="#tracks">Tracks</a>
+        <a href="#custom">Make your own</a>
         <a href="#support">Support</a>
       </nav>
     </header>
     <main id="main">
-      <section id="loot" aria-labelledby="loot-title">
-        <div class="section-head"><span class="section-no" aria-hidden="true">01</span><h2 id="loot-title">Find discs</h2></div>
-        <p class="small" style="margin-block-end: 12px;">50% bonus roll in newly generated chests. Original loot unchanged.</p>
-        <div class="table-wrap" tabindex="0" aria-label="Scrollable loot table">
-          <table>
-            <thead><tr><th scope="col">Structure</th><th scope="col">Discs</th></tr></thead>
-            <tbody>
-<tr><th scope="row">Simple dungeon</th><td><ul class="disc-list"><li>J.S. Bach - Orchestral Suite No. 3 in D Major, BWV 1068</li><li>J.S. Bach - Toccata and Fugue in D Minor, BWV 565</li></ul></td></tr>
-<tr><th scope="row">Abandoned mineshaft</th><td><ul class="disc-list"><li>Mozart - Symphony No. 40 in G Minor, K.550: I. Molto allegro</li><li>Albinoni - Adagio in G Minor</li></ul></td></tr>
-<tr><th scope="row">Shipwreck supply</th><td><ul class="disc-list"><li>Handel - Xerxes, HWV 40</li><li>Mozart - Overture to The Marriage of Figaro, K.492</li></ul></td></tr>
-<tr><th scope="row">Desert pyramid</th><td><ul class="disc-list"><li>Mozart - Alla Turca (Rondo alla turca, K.331)</li><li>Mozart - Serenade in G Major, K.525: Eine kleine Nachtmusik</li></ul></td></tr>
-<tr><th scope="row">Jungle temple</th><td><ul class="disc-list"><li>Mozart - Sonata No. 13 in B-flat Major, K.333: I. Allegro</li><li>J.S. Bach - Orchestral Suite No. 2 in B Minor, BWV 1067: VI. Menuett</li></ul></td></tr>
-<tr><th scope="row">Buried treasure</th><td><ul class="disc-list"><li>Mozart - Piano Concerto No. 21 in C Major, K.467: II. Andante</li></ul></td></tr>
-<tr><th scope="row">Stronghold library</th><td><ul class="disc-list"><li>Mozart - Sonata No. 13 in B-flat Major, K.333: III. Allegretto grazioso</li></ul></td></tr>
-<tr><th scope="row">End city treasure</th><td><ul class="disc-list"><li>J.S. Bach - Orchestral Suite No. 2 in B Minor, BWV 1067: VII. Badinerie</li></ul></td></tr>
-<tr><th scope="row">Trial chambers (reward)</th><td><ul class="disc-list"><li>Mozart - Sonata No. 13 in B-flat Major, K.333: II. Andante cantabile</li></ul></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
       <section id="tracks" aria-labelledby="tracks-title">
-        <div class="section-head"><span class="section-no" aria-hidden="true">02</span><h2 id="tracks-title">Tracks</h2></div>
+        <div class="section-head"><span class="section-no" aria-hidden="true">01</span><h2 id="tracks-title">Tracks</h2></div>
         <p class="small" style="margin-block-end: 12px;">Track names link to their Chosic source page.</p>
         <div class="table-wrap" tabindex="0" aria-label="Scrollable tracklist table">
           <table>
@@ -411,6 +391,19 @@
 <tr><td><span class="track-cell"><img class="disc-icon" src="discs/bach_toccata_fugue_d_minor.png" width="32" height="32" alt="" loading="lazy"><span class="track-meta"><a class="track-link" href="https://www.chosic.com/download-audio/25893/" target="_blank" rel="noopener noreferrer"><span class="track-name">J.S. Bach - Toccata and Fugue in D Minor, BWV 565</span> <span class="source-arrow" aria-hidden="true">&#8599;</span><span class="visually-hidden">(Chosic source, opens in a new tab)</span></a><code>music_disc_plus:bach_toccata_fugue_d_minor</code></span></span></td><td class="num">8:38</td><td class="num">14</td></tr>
             </tbody>
           </table>
+        </div>
+      </section>
+      <section id="custom" aria-labelledby="custom-title">
+        <div class="section-head"><span class="section-no" aria-hidden="true">02</span><h2 id="custom-title">Make your own</h2></div>
+        <div class="note">
+          <p>This add-on can be used as a sample/template. The included tracks are examples.</p>
+          <ol style="margin-block-start: 12px;">
+            <li>Add your <span class="inline-code"><code>.ogg</code></span> file to <span class="inline-code"><code>MusicDiscPlus_RP/sounds/music_disc_plus/</code></span>.</li>
+            <li>Create a disc item JSON in <span class="inline-code"><code>MusicDiscPlus_BP/items/</code></span> (copy an existing one and change the ID, duration, and comparator).</li>
+            <li>Register the sound in <span class="inline-code"><code>MusicDiscPlus_RP/sounds/sound_definitions.json</code></span> and the texture in <span class="inline-code"><code>MusicDiscPlus_RP/textures/item_texture.json</code></span>.</li>
+            <li>Add the name in <span class="inline-code"><code>MusicDiscPlus_RP/texts/en_US.lang</code></span> and the disc entry in <span class="inline-code"><code>MusicDiscPlus_BP/scripts/main.js</code></span>.</li>
+          </ol>
+          <p style="margin-block-start: 10px;">Use your own music or recordings you have permission to use.</p>
         </div>
       </section>
       <section id="support" aria-labelledby="support-title">
